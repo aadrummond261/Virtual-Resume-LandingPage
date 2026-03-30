@@ -16,7 +16,7 @@ html {
   --muted: #6f6476;
   --primary: #c2185b;
   --primary-dark: #8e1443;
-  --primary-soft: #f8d9e6;
+  --primary-soft: #c76b91;
   --border: #f1d8e3;
   --shadow: 0 10px 30px rgba(120, 57, 88, 0.08);
   --shadow-hover: 0 18px 38px rgba(120, 57, 88, 0.14);
@@ -62,8 +62,8 @@ a:hover {
   top: 0;
   z-index: 1000;
   backdrop-filter: blur(14px);
-  background: rgba(255, 248, 251, 0.88);
-  border-bottom: 1px solid rgba(194, 24, 91, 0.08);
+  background: rgba(222, 60, 130, 0.88);
+  border-bottom: 1px solid rgba(215, 22, 99, 0.08);
 }
 
 .nav {
